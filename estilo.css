@@ -1,0 +1,213 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(fondos/fondoDefault.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.text-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    padding: 10px;
+    background-image: url(fondos/fondoReproductor.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.botonesCanciones {
+    width: 100%;
+    max-width: 600px;
+}
+
+.btn {
+    color: black;
+    border: 2px solid black;
+}
+
+.btn-primary {
+    background-color: orange;
+    color: black
+}
+
+.btn-primary:hover {
+    background-color: orange;
+    border: 2px solid orange;
+    color: black;
+}
+
+img {
+    margin-bottom: 15px;
+    border: 2px solid black
+}
+
+.btn-group {
+    margin-top: 10px;
+}
+
+#volumen, #pogreso {
+    -webkit-appearance: none; /* elimina el estilo nativo para poder personalizarlo */
+    appearance: none;         /* elimina el estilo nativo para poder personalizarlo (algunos navegadores no reconen la primera opcion) */
+    width: 100%;              /* el componente ocupa todo el ancho del contenedor */
+    height: 6px;              /* grosor visual del control */
+    border-radius: 5px;       /* bordes redondeados del contenedor del control */
+    background: transparent;  /* fondo transparente para personalizar el slider */
+    outline: none;            /* quita el contorno por foco */
+}
+
+/* slider visible de la barra de volumen en navegadores webkit (Chrome, Edge, Safari) */
+#volumen::-webkit-slider-runnable-track {
+    height: 6px;                     /* grosor visual del slider */
+    background:deeppink;           /* color del slider */
+    border-radius: 5px;              /* bordes redondeados */
+}
+
+/* bolita del slider de la barra de volumen en navegadores webkit (Chrome, Edge, Safari) */
+#volumen::-webkit-slider-thumb {
+    -webkit-appearance: none;     /* elimina el estilo nativo para poder personalizarlo */
+    width: 18px;                  /* ancho de la bolita */
+    height: 18px;                 /* alto de la bolita */
+    background: deeppink;       /* color de la bolita */
+    border: 2px solid black;    /* borde de la bolita */
+    border-radius: 50%;           /* hace la bolita perfectamente redonda */
+    cursor: pointer;              /* cambia el cursor al pasar por encima */
+    transition: 0.2s;             /* efecto de transición suave al interactuar */
+}
+
+#volumen::-webkit-slider-thumb:hover {
+    background: hotpink;        /* color del slider al pasar el ratón por encima */
+}
+
+/* slider visible de la barra de volumen en Mozilla Firefox */
+#volumen::-moz-range-track {
+    height: 6px;                     /* grosor visual del slider */
+    background:deeppink;           /* color del slider */
+    border-radius: 5px;              /* bordes redondeados */
+}
+
+/* bolita del slider de la barra de volumen en Mozilla Firefox */
+#volumen::-moz-range-thumb {
+    appearance: none;             /* elimina el estilo nativo para poder personalizarlo */
+    width: 18px;                  /* ancho de la bolita */
+    height: 18px;                 /* alto de la bolita */
+    background: deeppink;       /* color de la bolita */
+    border: 2px solid black;    /* borde de la bolita */
+    border-radius: 50%;           /* hace la bolita perfectamente redonda */
+    cursor: pointer;              /* cambia el cursor al pasar por encima */
+    transition: 0.2s;             /* efecto de transición suave al interactuar */
+}
+
+#volumen::-moz-range-thumb:hover {
+    background: hotpink;        /* color del slider al pasar el ratón por encima */
+}
+
+/* slider visible de la barra de progreso en navegadores webkit (Chrome, Edge, Safari) */
+#progreso::-webkit-slider-runnable-track {
+    height: 6px;                     /* grosor visual del slider */
+    background: lawngreen;         /* color del slider */
+    border-radius: 5px;              /* bordes redondeados */
+}
+
+/* bolita del slider de la barra de pogreso en navegadores webkit (Chrome, Edge, Safari) */
+#progreso::-webkit-slider-thumb {
+    -webkit-appearance: none;     /* elimina el estilo nativo para poder personalizarlo */
+    width: 18px;                  /* ancho de la bolita */
+    height: 18px;                 /* alto de la bolita */
+    background: lawngreen;      /* color de la bolita */
+    border: 2px solid black;    /* borde de la bolita */
+    border-radius: 50%;           /* hace la bolita perfectamente redonda */
+    cursor: pointer;              /* cambia el cursor al pasar por encima */
+    transition: 0.2s;             /* efecto de transición suave al interactuar */
+}
+
+#progreso::-webkit-slider-thumb:hover {
+    background: limegreen;       /* color del slider al pasar el ratón por encima */      
+}
+
+/* slider visible de la barra de progreso en Mozilla Firefox */
+#progreso::-moz-range-track {
+    height: 6px;                     /* grosor visual del slider */
+    background: lawngreen;         /* color del slider */
+    border-radius: 5px;              /* bordes redondeados */
+}
+
+/* bolita del slider de la barra de progreso en Mozilla Firefox */
+#progreso::-moz-range-thumb {
+    appearance: none;             /* elimina el estilo nativo para poder personalizarlo */
+    width: 18px;                  /* ancho de la bolita */
+    height: 18px;                 /* alto de la bolita */
+    background: lawngreen;       /* color de la bolita */
+    border: 2px solid black;    /* borde de la bolita */
+    border-radius: 50%;           /* hace la bolita perfectamente redonda */
+    cursor: pointer;              /* cambia el cursor al pasar por encima */
+    transition: 0.2s;             /* efecto de transición suave al interactuar */
+}
+
+#progreso::-moz-range-thumb:hover {
+    background: limegreen;       /* color del slider al pasar el ratón por encima */
+}
+
+.bi {
+    font-size: 1.5rem;   /* tamaño del icono (por defecto es 1rem) */
+    color: black;      /* color del icono */
+    font-weight: bold;   /* negrita para el icono (aunque depende del icono) */
+}
+
+
+/* para pantallas moviles */
+@media (max-width: 600px) {
+    body {
+        flex-direction: column;
+        padding: 10px;
+        height: auto;
+    }
+
+    .text-center {
+        width: 85%;
+        padding: 10px;
+        background-size: cover;
+        border-width: 1px;
+    }
+
+    .botonesCanciones {
+        max-width: 100%;
+    }
+
+    .btn {
+        font-size: 0.8rem;
+        padding: 6px;
+        margin: 3px 0;
+    }
+
+    img {
+        width: 75%;
+        height: auto;
+    }
+
+    .bi {
+        font-size: 1.2rem;
+    }
+
+    #volumen, #progreso {
+        height: 6px;
+    }
+
+    #volumen::-webkit-slider-thumb, #progreso::-webkit-slider-thumb {
+        width: 14px;
+        height: 14px;
+    }
+
+    #volumen::-moz-range-thumb, #progreso::-moz-range-thumb {
+        width: 14px;
+        height: 14px;
+    }
+}

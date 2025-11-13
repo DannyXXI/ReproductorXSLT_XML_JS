@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="reproductor.xsl"?>
+<reproductor>
+    <titulo>Reproductor XSLT - JS</titulo>
+    <favicon>favicon.ico</favicon>
+    <imgInicial>imagenes/imgDefault.jpg</imgInicial>
+    <archivoCSS>estilo.css</archivoCSS>
+    <archivoJS>script.js</archivoJS>
+    <canciones>
+        <cancion>
+            <codigo>1</codigo>
+            <nombre>Satan</nombre>
+            <archivo>canciones/satan.mp3</archivo>
+            <imagen>imagenes/elmo.gif</imagen>
+            <fondo>fondos/fuego.gif</fondo>
+        </cancion>
+        <cancion>
+            <codigo>2</codigo>
+            <nombre>Heimdal</nombre>
+            <archivo>canciones/heimdal.mp3</archivo>
+            <imagen>imagenes/ascensor.gif</imagen>
+            <fondo>fondos/tecno.gif</fondo>
+        </cancion>
+        <cancion>
+            <codigo>3</codigo>
+            <nombre>Anastasia</nombre>
+            <archivo>canciones/anastasia.mp3</archivo>
+            <imagen>imagenes/anastasia.gif</imagen>
+            <fondo>fondos/camarada.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>4</codigo>
+            <nombre>Zeus</nombre>
+            <archivo>canciones/zeus.mp3</archivo>
+            <imagen>imagenes/zeus.gif</imagen>
+            <fondo>fondos/espacio.gif</fondo>
+        </cancion>
+        <cancion>
+            <codigo>5</codigo>
+            <nombre>Ra</nombre>
+            <archivo>canciones/ra.mp3</archivo>
+            <imagen>imagenes/ra.png</imagen>
+            <fondo>fondos/piramides.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>6</codigo>
+            <nombre>Gilgamesh</nombre>
+            <archivo>canciones/gilgamesh.mp3</archivo>
+            <imagen>imagenes/bromance.jpg</imagen>
+            <fondo>fondos/estatua.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>7</codigo>
+            <nombre>Juana de Arco</nombre>
+            <archivo>canciones/juanaDeArco.mp3</archivo>
+            <imagen>imagenes/juana.jpg</imagen>
+            <fondo>fondos/franchutelandia.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>8</codigo>
+            <nombre>Pinocho</nombre>
+            <archivo>canciones/pinocho.mp3</archivo>
+            <imagen>imagenes/pinocho.png</imagen>
+            <fondo>fondos/estudio.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>9</codigo>
+            <nombre>Sun Wukong</nombre>
+            <archivo>canciones/sunWukong.mp3</archivo>
+            <imagen>imagenes/monete.png</imagen>
+            <fondo>fondos/bosque.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>10</codigo>
+            <nombre>Aladdin</nombre>
+            <archivo>canciones/aladdin.mp3</archivo>
+            <imagen>imagenes/genio.gif</imagen>
+            <fondo>fondos/agraba.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>11</codigo>
+            <nombre>Odin</nombre>
+            <archivo>canciones/odin.mp3</archivo>
+            <imagen>imagenes/mamado.gif</imagen>
+            <fondo>fondos/hielo.jpg</fondo>
+        </cancion>
+        <cancion>
+            <codigo>12</codigo>
+            <nombre>Harry Potter</nombre>
+            <archivo>canciones/harry.mp3</archivo>
+            <imagen>imagenes/potter.gif</imagen>
+            <fondo>fondos/gryfindor.jpg</fondo>
+        </cancion>
+    </canciones>
+</reproductor>
